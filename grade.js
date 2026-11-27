@@ -1,0 +1,12 @@
+const age = 25;
+const hasLicense = true;
+
+if (age >= 18) {
+  if (hasLicense) {
+    console.log("You can drive");
+  } else {
+    console.log("Get a license first");
+  }
+} else {
+  console.log("Too young");
+}
